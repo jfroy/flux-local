@@ -1,6 +1,6 @@
 # Docker environment for local development in devcontainer
 
-FROM ubuntu:jammy-20240530
+FROM ubuntu:jammy-20261114.1
 
 RUN apt-get update --fix-missing && \
     apt-get upgrade -y && \
